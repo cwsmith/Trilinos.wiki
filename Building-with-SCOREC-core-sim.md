@@ -11,6 +11,19 @@ parmetis/mpich3.1.2/4.0.3
 load 
 ```
 
+```
+mkdir trilinos
+cd trilinos
+git clone git@github.com:cwsmith/Trilinos.git src
+cd src
+git clone git@github.com:SCOREC/core-sim.git SCOREC
+cd SCOREC
+git checkout tri-core-sim
+cd ../../
+mkdir build
+```
+
+
 ### Configure
 ```
 #Modify these paths for your system.
