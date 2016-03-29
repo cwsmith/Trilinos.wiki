@@ -1,6 +1,6 @@
 ## On SCOREC Squeeze Workstations
 
-### Setup
+### Environment Setup 
 ```
 module load \
 mpich3/3.1.2-thread-multiple \
@@ -10,7 +10,7 @@ git/2.1.0 \
 parmetis/mpich3.1.2/4.0.3
 load 
 ```
-
+### Repo Setup 
 ```
 mkdir trilinos
 cd trilinos
